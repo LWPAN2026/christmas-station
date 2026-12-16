@@ -1,0 +1,3 @@
+const configured=()=>/^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/.test(SUPABASE_URL)&&(/^(sb_publishable_|eyJ)/.test(SUPABASE_KEY));
+async function api(path,body,token){if(!configured())throw Error('尚未設定 Supabase');const headers={'apikey':SUPABASE_KEY,'Content-Type':'application/json'};if(token)headers.Authorization='Bearer '+token;else if(SUPABASE_KEY.startsWith('eyJ'))headers.Authorization='Bearer '+SUPABASE_KEY;const r=await fetch(SUPABASE_URL.replace(/\/$/,'')+path,{method:'POST',headers,body:JSON.stringify(body)});const data=await r.json();if(!r.ok)throw Error(data.message||data.msg||data.error_description||'服務暫時無法使用');return data}
+const rpc=(name,body={},token)=>api('/rest/v1/rpc/'+name,body,token);
