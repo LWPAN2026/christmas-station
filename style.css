@@ -5,3 +5,18 @@ header{justify-content:flex-end}header #admin{text-decoration:none;font-size:16p
 
 /* V2.5 calendar */
 .calendar-date{gap:10px}.calendar-art{width:142px;flex:0 0 142px;min-width:0}.calendar-art svg{display:block;width:100%;height:auto;overflow:visible}.calendar-date>span{line-height:1.7;min-width:0}#cal-paper{transform-origin:164.5px 64px;transform-box:view-box}#cal-arm{transform-origin:80px 109px;transform-box:view-box}@media(max-width:380px){.calendar-art{width:120px;flex-basis:120px}.calendar-date>span{font-size:12px}}
+
+/* V2.6 */
+.danger{background:#a33b36}.mfa-secret{overflow-wrap:anywhere;font-family:monospace;user-select:all}#mfa-qr{display:block;max-width:100%;margin:10px 0}#mfa{max-width:440px}#mfa-form button{margin-top:12px;margin-right:8px}#turnstile-box{max-width:100%;margin:14px 0}#security-counts,#audit-log{white-space:pre-wrap;overflow-wrap:anywhere}#forget-receipt{margin:8px 0}
+.flake-0{left:0%;width:2px;height:2px;animation-duration:8s;animation-delay:-0s}
+.flake-1{left:37%;width:3px;height:3px;animation-duration:9s;animation-delay:-1s}
+.flake-2{left:74%;width:4px;height:4px;animation-duration:10s;animation-delay:-2s}
+.flake-3{left:11%;width:2px;height:2px;animation-duration:11s;animation-delay:-3s}
+.flake-4{left:48%;width:3px;height:3px;animation-duration:12s;animation-delay:-4s}
+.flake-5{left:85%;width:4px;height:4px;animation-duration:8s;animation-delay:-5s}
+.flake-6{left:22%;width:2px;height:2px;animation-duration:9s;animation-delay:-6s}
+.flake-7{left:59%;width:3px;height:3px;animation-duration:10s;animation-delay:-7s}
+.flake-8{left:96%;width:4px;height:4px;animation-duration:11s;animation-delay:-8s}
+.flake-9{left:33%;width:2px;height:2px;animation-duration:12s;animation-delay:-9s}
+.flake-10{left:70%;width:3px;height:3px;animation-duration:8s;animation-delay:-10s}
+.flake-11{left:7%;width:4px;height:4px;animation-duration:9s;animation-delay:-11s}
